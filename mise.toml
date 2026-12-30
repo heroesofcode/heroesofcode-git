@@ -1,5 +1,5 @@
 [tools]
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 [tasks.lint]
 run = "cargo clippy --workspace --all-targets --all-features"
